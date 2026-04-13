@@ -1,0 +1,26 @@
+[package]
+name = "acri-calculator"
+version = "0.2.0"
+edition = "2021"
+description = "Applied Composite Regulatory Index (ACRI) Calculator - Rust Implementation"
+authors = ["skripsi"]
+
+[dependencies]
+polars = { version = "0.45", default-features = false, features = ["parquet", "csv", "dtype-i8", "dtype-i16", "dtype-u8"] }
+anyhow = "1.0"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4.5", features = ["derive"] }
+indicatif = "0.17"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+
+[[bin]]
+name = "acri_main"
+path = "src/main.rs"
+
+[lib]
+name = "acri_calculator"
+path = "src/lib.rs"
