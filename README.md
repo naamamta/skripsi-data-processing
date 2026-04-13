@@ -1,0 +1,1 @@
+This is a backup of my skripsi codes. All the files are organized according to the usage. One thing that needs to be cautious is the scraper file. This scraper uses element extraction, and this scraper doesn't use any hidden API at BPS's site. So, it's no longer working as BPS changes their structure.
